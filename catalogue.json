@@ -53,7 +53,7 @@
       "id": "stash",
       "name": "Stash",
       "tagline": "Collection et avis : films, séries, anime et mangas.",
-      "folder": "ma_collection",
+      "folder": "stash",
       "windowsFolder": "Programs\\Stash",
       "package": "com.matteo.ma_collection",
       "logo": "2963baac18a9836fe3f6126e770152912efd8271bc876ff439c8b9f00546b940",
