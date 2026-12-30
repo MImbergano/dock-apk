@@ -1,0 +1,70 @@
+{
+  "format": 1,
+  "apps": [
+    {
+      "id": "nova",
+      "name": "Nova",
+      "tagline": "Ton calendrier : cours, travail et retrouvailles.",
+      "folder": "nova",
+      "windowsFolder": "Nova",
+      "package": "com.example.mon_horaire_ecole",
+      "colors": {
+        "night": "#1A1224",
+        "surface": "#231932",
+        "outline": "#3D2F55",
+        "primary": "#FFC266",
+        "onPrimary": "#2E1C02",
+        "muted": "#B9AECB"
+      }
+    },
+    {
+      "id": "macao",
+      "name": "Macao",
+      "tagline": "Tes mots de passe, chiffrés sur ton appareil.",
+      "folder": "MACAO",
+      "windowsFolder": "Programs\\Macao",
+      "package": "com.example.macao",
+      "colors": {
+        "night": "#0F1320",
+        "surface": "#171D30",
+        "outline": "#2C3550",
+        "primary": "#FF8F52",
+        "onPrimary": "#2A1205",
+        "muted": "#A9AFC0"
+      }
+    },
+    {
+      "id": "yomu",
+      "name": "Yomu",
+      "tagline": "Lis tes BD et mangas en CBZ.",
+      "folder": "cbz_reader",
+      "windowsFolder": "Programs\\Yomu",
+      "package": "com.example.cbz_reader",
+      "colors": {
+        "night": "#101A14",
+        "surface": "#16221B",
+        "outline": "#2A3D30",
+        "primary": "#E8B45A",
+        "onPrimary": "#2A1C05",
+        "muted": "#A6B5A8"
+      }
+    },
+    {
+      "id": "stash",
+      "name": "Stash",
+      "tagline": "Collection et avis : films, séries, anime et mangas.",
+      "folder": "ma_collection",
+      "windowsFolder": "Programs\\Stash",
+      "package": "com.matteo.ma_collection",
+      "logo": "2963baac18a9836fe3f6126e770152912efd8271bc876ff439c8b9f00546b940",
+      "colors": {
+        "night": "#1F1019",
+        "surface": "#2B1723",
+        "outline": "#4C2D40",
+        "primary": "#FF9FC0",
+        "onPrimary": "#3A0A1D",
+        "muted": "#C6ACB8"
+      }
+    }
+  ]
+}
